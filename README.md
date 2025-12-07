@@ -55,4 +55,42 @@ command.
  * `cdk diff`        compare deployed stack with current state
  * `cdk docs`        open CDK documentation
 
+## Reference Resources
+
+### Pushover API
+
+Pushover is used for sending push notifications from the trading bot. The Pushover API allows you to send messages to mobile devices and desktops.
+
+- **Documentation**: https://pushover.net/api
+- **Required Environment Variables**:
+  - `PUSHOVER_APP_TOKEN`: Your Pushover application token
+  - `PUSHOVER_USER_KEY`: Your Pushover user key
+
+To get started with Pushover:
+1. Create an account at https://pushover.net
+2. Create an application to get your app token
+3. Get your user key from your account dashboard
+
+### Alpaca API
+
+Alpaca provides API-first trading solutions for stocks and crypto. This bot manages both paper trading and real trading accounts.
+
+- **Documentation**: https://docs.alpaca.markets/docs/getting-started
+- **Trading API**: Used for placing orders, managing positions, and accessing account information
+- **Paper Trading**: A simulated trading environment for testing strategies without real money
+- **Real Trading**: Live trading with actual funds
+
+**Account Types**:
+- **Paper Trading Account**: Use for testing and development. Provides a simulated trading environment with virtual funds.
+- **Real Trading Account**: Use for live trading with actual capital. Requires proper credentials and careful risk management.
+
+**Required Alpaca Credentials**:
+- API Key ID
+- API Secret Key
+- Base URL (different for paper vs live trading)
+  - Paper Trading: `https://paper-api.alpaca.markets`
+  - Live Trading: `https://api.alpaca.markets`
+
+For detailed API documentation, authentication methods, and trading examples, refer to the [Alpaca API Documentation](https://docs.alpaca.markets/docs/getting-started).
+
 Enjoy!

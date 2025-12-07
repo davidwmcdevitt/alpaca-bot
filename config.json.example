@@ -1,0 +1,12 @@
+{
+  "pushover": {
+    "app_token": "your_pushover_app_token_here",
+    "user_key": "your_pushover_user_key_here"
+  },
+  "alpaca": {
+    "api_key": "your_alpaca_api_key_here",
+    "api_secret": "your_alpaca_api_secret_here",
+    "base_url": "https://paper-api.alpaca.markets"
+  }
+}
+
