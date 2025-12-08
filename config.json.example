@@ -7,6 +7,21 @@
     "api_key": "your_alpaca_api_key_here",
     "api_secret": "your_alpaca_api_secret_here",
     "base_url": "https://paper-api.alpaca.markets"
+  },
+  "options": {
+    "target_investment": 1000,
+    "min_months": 6,
+    "max_months": 12,
+    "ideal_months": 9
+  },
+  "trading": {
+    "enabled": true,
+    "threshold": 0.6,
+    "order_type": "market",
+    "profit_taking_enabled": true,
+    "profit_threshold": 7.0,
+    "stop_loss_enabled": true,
+    "stop_loss_threshold": -20.0
   }
 }
 
